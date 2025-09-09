@@ -1,0 +1,15 @@
+//
+//  Production.xcconfig
+//  Snapp
+//
+//  Created by DigitAIPC on 06.06.25.
+//
+
+// Configuration settings file format documentation can be found at:
+// https://help.apple.com/xcode/#/dev745c5c974
+
+#include "Pods/Target Support Files/Pods-Snapp/Pods-Snapp.production.xcconfig"
+
+PRODUCT_BUNDLE_IDENTIFIER = com.am.snapp
+APP_DISPLAY_NAME = Snapp
+ENV=production

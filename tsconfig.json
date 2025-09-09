@@ -1,0 +1,54 @@
+{
+  "compilerOptions": {
+    "skipLibCheck": true,
+    "allowJs": true,
+    "allowSyntheticDefaultImports": true,
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "jsx": "react",
+    "lib": [
+      "es2021",
+      "dom"
+    ],
+    "moduleResolution": "node",
+    "noEmit": true,
+    "strict": true,
+    "target": "esnext",
+    "types": [
+      "jest",
+    ],
+    "baseUrl": "./",
+    "paths": {
+      "src/*": [
+        "./src/*",
+      ],
+      "components/*": [
+        "./src/components/*"
+      ],
+      "infrastructure/*": [
+        "./src/infrastructure/*"
+      ],
+      "assets/*": [
+        "./src/assets/*"
+      ],
+      "enums/*": [
+        "./src/enums/*"
+      ]
+    }
+  },
+  "include": [
+    "src",
+    "App.tsx",
+    "**/*.d.ts",
+    "src/infrastructure/theme/styled.d.ts",
+  ],
+  "typeRoots": [
+    "./types"
+  ],
+  "exclude": [
+    "node_modules",
+    "babel.config.js",
+    "metro.config.js"
+  ]
+}
